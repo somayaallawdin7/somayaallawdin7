@@ -1,9 +1,11 @@
 # 💫 About Me:
 CS Student | Driven by AI, Machine Learning, and continuous learning.
 
+🌍 **Founder of [Her Next Horizon](https://www.linkedin.com/company/hernexthorizon)**, an international initiative connecting young women with mentors across countries to access global educational opportunities. *Girls Beyond Borders.*
+
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/somayaallawdin) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/somayaallawdin) [![Her Next Horizon](https://img.shields.io/badge/Her%20Next%20Horizon-1E2A5A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/hernexthorizon)
 
 # 💻 Tech Stack:
 
